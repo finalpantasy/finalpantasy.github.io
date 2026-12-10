@@ -6,8 +6,9 @@
     <meta name="theme-color" content="#171E2B">
     <meta name="description" content="James Dupre leads the paid-media department at elk Marketing and built AdNexus, the agency's AI operating system for paid media. Part of the team behind the 2026 Meta Agency Award for Compartés.">
     <title>James Dupre · VP of Paid Media · Built AdNexus</title>
-    <link rel="stylesheet" href="./styles.css?v=adnexus-os2">
+    <link rel="stylesheet" href="./styles.css?v=adnexus-tools1">
     <script src="./script.js" defer></script>
+    <script src="./adnexus-demo.js?v=1" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -44,8 +45,8 @@
             <a class="hero-award" href="#work"><img src="./assets/meta-agency-awards-2026-winner.png" alt="Meta Agency Awards 2026 Winner" width="88" height="106"><span class="award-copy"><strong>2026 Meta Agency Award</strong><span>Our team’s Compartés holiday campaign ↓</span></span></a>
             <p class="hero-deck">I built AdNexus, the AI platform elk’s strategists use to run paid media. I lead the department and still go into client accounts myself.</p>
             <div class="hero-actions">
-              <a class="button button-dark" href="#adnexus">
-                See AdNexus
+              <a class="button button-dark" href="#adnexus-demo">
+                Try AdNexus workflows
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6" /></svg>
               </a>
               <a class="button button-outline" href="#work">
@@ -75,6 +76,53 @@
           <p>The system my team uses to plan, launch, measure, and improve paid media. It connects live ad, analytics, and store data with the client’s goals and history. Strategists can work in the app, ask in chat, or call the same tools from Claude.</p>
           <p>I used to spend eight hours on a deep audit. With AdNexus, I can do one in about 15 minutes. I can rebuild an account in about an hour instead of a week.</p>
         </div>
+        <div class="demo-wrap" id="adnexus-demo">
+          <section class="demo-shell" aria-labelledby="demo-heading" data-adnexus-demo>
+            <header class="demo-header">
+              <div><h3 id="demo-heading">AdNexus in action</h3><p>Three walkthroughs using a fictional ad account. Nothing connects to a live platform.</p></div>
+              <span class="demo-badge">Demo workspace</span>
+            </header>
+            <div class="demo-picker" role="group" aria-label="Choose a workflow" hidden>
+              <button type="button" data-workflow="audit" aria-pressed="true">Account Audit</button>
+              <button type="button" data-workflow="launch" aria-pressed="false">Bulk Launch</button>
+              <button type="button" data-workflow="brain" aria-pressed="false">The Brain</button>
+            </div>
+            <div class="demo-content">
+              <article class="demo-workflow" data-panel="audit">
+                <div class="demo-overview"><h4>Did performance fall, or did tracking break?</h4><p>The store still has orders, but Google Ads stopped recording purchases after a checkout change.</p></div>
+                <dl class="demo-evidence">
+                  <div><dt>Store orders</dt><dd>Still coming in</dd></div>
+                  <div><dt>Google Ads purchase tag</dt><dd>No recent purchase events</dd></div>
+                  <div><dt>Paid account change log</dt><dd>No matching budget or bid change</dd></div>
+                </dl>
+                <div class="demo-result" data-result><strong>Hold budget changes.</strong><p>Check the purchase tag against a completed order, then verify the event in Google Ads before revisiting bids. The store signal tells you to investigate; it doesn’t repair the missing conversions.</p></div>
+                <button class="button button-dark demo-action" type="button" data-next hidden data-open="Show audit recommendation" data-close="Hide recommendation">Show audit recommendation</button>
+              </article>
+              <article class="demo-workflow" data-panel="launch">
+                <div class="demo-overview"><h4>What can go to review?</h4><p>A strategist imports an ad plan. The launch check matches approved assets to their placements before creating anything.</p></div>
+                <dl class="demo-evidence">
+                  <div><dt>Feed</dt><dd>4 variants ready</dd></div>
+                  <div><dt>Stories</dt><dd>2 variants ready</dd></div>
+                  <div><dt>Reels</dt><dd>1 blocked: missing vertical video</dd></div>
+                </dl>
+                <div class="demo-result" data-result><strong>Preview: 6 paused ads ready; 1 blocked.</strong><p>Keep the Reels ad out until the right asset arrives. After approval, the platform check should confirm each created ad is paused and has its intended asset.</p></div>
+                <div class="demo-result demo-receipt" hidden data-receipt><strong>Simulated receipt: 6 created and verified paused.</strong><p>One ad stayed blocked. Nothing went live; this demo made no changes to any account.</p></div>
+                <div class="demo-actions"><button class="button button-dark demo-action" type="button" data-next hidden data-open="Preview batch" data-close="Hide preview">Preview batch</button><button class="button button-outline demo-action" type="button" data-approve hidden>Simulate approval</button></div>
+              </article>
+              <article class="demo-workflow" data-panel="brain">
+                <div class="demo-overview"><h4>Should we bring this campaign back?</h4><p>The Brain brings the client’s goals, a previous decision, and fresh performance together so a strategist doesn’t have to reconstruct the history.</p></div>
+                <dl class="demo-evidence">
+                  <div><dt>Client goal</dt><dd>Acquire new customers within the agreed cost limit</dd></div>
+                  <div><dt>Prior decision</dt><dd>Pause prospecting while the hero product is out of stock</dd></div>
+                  <div><dt>Current feed</dt><dd>Hero product is back in stock</dd></div>
+                </dl>
+                <div class="demo-result" data-result><strong>Check availability, then review a controlled restart.</strong><p>The reason for the pause may be gone. Verify the product can ship, review the current creative, and restart at a capped budget if both checks pass. Compare new-customer cost with the agreed limit before scaling.</p></div>
+                <button class="button button-dark demo-action" type="button" data-next hidden data-open="Ask the Brain" data-close="Hide answer">Ask the Brain</button>
+              </article>
+              <p class="demo-sr" aria-live="polite" data-announcement></p>
+            </div>
+          </section>
+        </div>
         <div class="adnexus-features">
           <article><h3>Research and plan</h3><p>Audit a prospect’s site or an existing ad account, pull competitor ads, and turn the findings into a channel plan, budget, or creative brief.</p></article>
           <article><h3>Make creative and fix feeds</h3><p>Compose product shots from existing photos, draft ad copy, and review which hooks and formats are working. Check shopping feeds and improve product titles before they go to market.</p></article>
@@ -82,10 +130,6 @@
           <article><h3>Watch spend and find fixes</h3><p>Check pacing across ad platforms, flag spend stoppages, billing holds, and disapprovals, and surface optimization opportunities daily or whenever a strategist asks.</p></article>
           <article><h3>Measure and explain</h3><p>Investigate what changed and whether a prior change worked. Build charts and client reports with recommended next steps, or use geo tests, A/B readouts, and media mix modeling when attribution isn’t enough.</p></article>
           <article><h3>Keep the account’s memory</h3><p>The Brain keeps client goals, playbooks, past decisions, and handoff notes with the live numbers. A strategist can pick up an unfamiliar account and know what to check and why.</p></article>
-        </div>
-        <div class="adnexus-example">
-          <h3>What happens when tracking breaks</h3>
-          <p>An audit shows which checks ran and what data is missing. If purchase tracking can’t be trusted, it withholds a recommendation to move spend. The strategist can still act on the findings that hold up. Live changes are previewed, approved, checked against the platform, and logged with an undo path where supported.</p>
         </div>
         <div class="capture-gallery">
           <figure class="capture">
@@ -104,8 +148,8 @@
         <div class="about-grid">
           <div class="about-copy">
             <h2 id="about-title">How I got here</h2>
-            <p>I started in ecommerce, running paid search and launching Google Shopping for an auto-parts retailer. I moved into agency consulting, where I worked on lead generation as well as ecommerce. I joined elk in 2017 as its first paid-media hire. Today I report to the CEO and lead the team I built.</p>
-            <p>I still go into the accounts. Before I move a budget, I want to know whether demand changed, tracking broke, or the channel ran out of room to grow. A dashboard can tell me what moved. Sorting out why is the work.</p>
+            <p>I started in ecommerce, running paid search and launching Google Shopping for an auto-parts retailer. I moved into agency consulting, where I worked on lead generation as well as ecommerce. I joined elk in 2017 to work on acquisition and analytics. Today I report to the CEO and lead the paid-media team.</p>
+            <p>I still go into the accounts. Before I move a budget, I want to know whether demand changed, tracking broke, or the channel ran out of room to grow. A dashboard can tell me what moved. Sorting out why is the work. <a href="https://elkhq.com/blog/how-to-scale-ad-spend/">How I decide whether to spend more</a>.</p>
             <p>As the team grew, I wrote down how we audit accounts, launch campaigns, and review the results. Then I built those checks and decisions into AdNexus so new strategists could run the work themselves instead of waiting for me to walk them through it.</p>
           </div>
           <aside class="career-card" aria-label="Career at a glance">
