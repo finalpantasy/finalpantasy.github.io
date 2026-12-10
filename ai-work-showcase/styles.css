@@ -573,3 +573,9 @@ body .closing .closing-links a:not(.button) { font-size: 0.8125rem; }
 
 .campaign-case a:hover { color: var(--acid); }
 .campaign-case a:focus-visible { outline-color: var(--acid); }
+
+.adnexus-features { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; margin-bottom: 2.2rem; }
+.adnexus-features article { border-top: 1px solid rgba(255,255,255,.55); padding-top: 1rem; }
+.adnexus-features h3 { margin: 0 0 .4rem; font-size: 1.17rem; }
+.adnexus-features p { max-width: 36ch; margin: 0; }
+@media (max-width: 760px) { .adnexus-features { grid-template-columns: 1fr; gap: 1rem; } }
