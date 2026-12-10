@@ -105,3 +105,10 @@ p{max-width:67ch}
   .campaign-results div{padding:.55rem}
   .hero-coordinate{display:none}
 }
+
+.adnexus-features{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem clamp(1.25rem,4vw,3rem)}
+.adnexus-features article{border-top:1px solid var(--line);padding:.85rem 0 .4rem}
+.adnexus-example{margin-top:1.35rem;padding-block:.95rem;background:var(--blue-soft)}
+.adnexus-example h3{color:var(--deep-blue)}
+.adnexus-example p{margin-top:.35rem;color:var(--muted)}
+@media(max-width:560px){.adnexus-features{grid-template-columns:1fr}}
